@@ -16,8 +16,7 @@ Option B, Git repo:
 
 ## Notes
 - No platform badge or "created by" credit is included.
-- The audit form uses Netlify Forms (`data-netlify="true"`). After the first deploy, check Netlify > Forms and set an email notification to bostontechagency@gmail.com.
-- Add Kodak's headshot later by replacing the AK avatar block in the founder section.
+- The strategy-call form uses Netlify Forms (`data-netlify="true"`) and registers as `free-audit` for the existing submission notifications.
 - Add verified portfolio numbers and testimonials only when they can be documented.
 - When a custom domain is bought, add it in Netlify > Domain management. No rebuild is needed.
 
